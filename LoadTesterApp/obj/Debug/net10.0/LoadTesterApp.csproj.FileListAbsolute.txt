@@ -1,0 +1,14 @@
+C:\Users\Mateo\Downloads\labs teleco 1\LoadTesterApp\bin\Debug\net10.0\LoadTesterApp.exe
+C:\Users\Mateo\Downloads\labs teleco 1\LoadTesterApp\bin\Debug\net10.0\LoadTesterApp.deps.json
+C:\Users\Mateo\Downloads\labs teleco 1\LoadTesterApp\bin\Debug\net10.0\LoadTesterApp.runtimeconfig.json
+C:\Users\Mateo\Downloads\labs teleco 1\LoadTesterApp\bin\Debug\net10.0\LoadTesterApp.dll
+C:\Users\Mateo\Downloads\labs teleco 1\LoadTesterApp\bin\Debug\net10.0\LoadTesterApp.pdb
+C:\Users\Mateo\Downloads\labs teleco 1\LoadTesterApp\obj\Debug\net10.0\LoadTesterApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mateo\Downloads\labs teleco 1\LoadTesterApp\obj\Debug\net10.0\LoadTesterApp.AssemblyInfoInputs.cache
+C:\Users\Mateo\Downloads\labs teleco 1\LoadTesterApp\obj\Debug\net10.0\LoadTesterApp.AssemblyInfo.cs
+C:\Users\Mateo\Downloads\labs teleco 1\LoadTesterApp\obj\Debug\net10.0\LoadTesterApp.csproj.CoreCompileInputs.cache
+C:\Users\Mateo\Downloads\labs teleco 1\LoadTesterApp\obj\Debug\net10.0\LoadTesterApp.dll
+C:\Users\Mateo\Downloads\labs teleco 1\LoadTesterApp\obj\Debug\net10.0\refint\LoadTesterApp.dll
+C:\Users\Mateo\Downloads\labs teleco 1\LoadTesterApp\obj\Debug\net10.0\LoadTesterApp.pdb
+C:\Users\Mateo\Downloads\labs teleco 1\LoadTesterApp\obj\Debug\net10.0\LoadTesterApp.genruntimeconfig.cache
+C:\Users\Mateo\Downloads\labs teleco 1\LoadTesterApp\obj\Debug\net10.0\ref\LoadTesterApp.dll
